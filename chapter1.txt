@@ -1,0 +1,1 @@
+Szép ez az első fejezet a Git használatához.
