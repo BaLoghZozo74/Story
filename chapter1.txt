@@ -1,1 +1,1 @@
-Szép ez az első fejezet a Git használatához.
+Szép ez az első fejezet a Git használatához, de az érn megjelentek az Alienek.
